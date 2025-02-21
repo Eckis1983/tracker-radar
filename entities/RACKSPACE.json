@@ -2,7 +2,8 @@
     "name": "RACKSPACE",
     "displayName": "RACKSPACE",
     "properties": [
-        "spaceweather.com"
+        "spaceweather.com",
+        "spaceweathergallery2.com"
     ],
     "prevalence": {
         "tracking": 0,

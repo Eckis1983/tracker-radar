@@ -20671,6 +20671,33 @@
         ],
         "displayName": "Alternet Media"
     },
+    "alterramtn.co": {
+        "entityName": "Alterra Mountain Company",
+        "aliases": [
+            "Alterra Mountain Company",
+            "Intrawest",
+            "Intrawest US Holdings Inc"
+        ],
+        "displayName": "Alterra"
+    },
+    "ikonpass.com": {
+        "entityName": "Alterra Mountain Company",
+        "aliases": [
+            "Alterra Mountain Company",
+            "Intrawest",
+            "Intrawest US Holdings Inc"
+        ],
+        "displayName": "Alterra"
+    },
+    "winterparkresort.com": {
+        "entityName": "Alterra Mountain Company",
+        "aliases": [
+            "Alterra Mountain Company",
+            "Intrawest",
+            "Intrawest US Holdings Inc"
+        ],
+        "displayName": "Alterra"
+    },
     "doomworld.com": {
         "entityName": "Alterverse",
         "aliases": [
@@ -26916,7 +26943,45 @@
     "apartmenttherapy.com": {
         "entityName": "Apartment Therapy Media",
         "aliases": [
-            "Apartment Therapy Media"
+            "AT Media",
+            "Apartment Therapy Media",
+            "Apartment Therapy, LLC"
+        ],
+        "displayName": "Apartment Therapy Media"
+    },
+    "apartmenttherapymedia.com": {
+        "entityName": "Apartment Therapy Media",
+        "aliases": [
+            "AT Media",
+            "Apartment Therapy Media",
+            "Apartment Therapy, LLC"
+        ],
+        "displayName": "Apartment Therapy Media"
+    },
+    "cubbyathome.com": {
+        "entityName": "Apartment Therapy Media",
+        "aliases": [
+            "AT Media",
+            "Apartment Therapy Media",
+            "Apartment Therapy, LLC"
+        ],
+        "displayName": "Apartment Therapy Media"
+    },
+    "dormtherapy.com": {
+        "entityName": "Apartment Therapy Media",
+        "aliases": [
+            "AT Media",
+            "Apartment Therapy Media",
+            "Apartment Therapy, LLC"
+        ],
+        "displayName": "Apartment Therapy Media"
+    },
+    "thekitchn.com": {
+        "entityName": "Apartment Therapy Media",
+        "aliases": [
+            "AT Media",
+            "Apartment Therapy Media",
+            "Apartment Therapy, LLC"
         ],
         "displayName": "Apartment Therapy Media"
     },
@@ -28726,13 +28791,6 @@
         ],
         "displayName": "Arzneimittelkommission der deutschen Ärzteschaft (AkdÄ)"
     },
-    "asahicom.jp": {
-        "entityName": "Asahi Shimbun",
-        "aliases": [
-            "Asahi Shimbun"
-        ],
-        "displayName": "Asahi Shimbun"
-    },
     "tvserial.it": {
         "entityName": "Asap Online Srl",
         "aliases": [
@@ -28798,7 +28856,8 @@
     "ascension.org": {
         "entityName": "Ascension",
         "aliases": [
-            "Ascension"
+            "Ascension",
+            "Ascension Health Alliance d/b/a Ascension"
         ],
         "displayName": "Ascension"
     },
@@ -43285,9 +43344,9 @@
         "displayName": "Beslist.nl"
     },
     "bbycastatic.ca": {
-        "entityName": "Best Buy",
+        "entityName": "Best Buy Co, Inc.",
         "aliases": [
-            "Best Buy"
+            "Best Buy Co, Inc."
         ],
         "displayName": "Best Buy"
     },
@@ -47504,13 +47563,6 @@
             "Boomkat Limited"
         ],
         "displayName": "Boomkat"
-    },
-    "nudgespot.com": {
-        "entityName": "Boomtrain Inc.",
-        "aliases": [
-            "Boomtrain Inc."
-        ],
-        "displayName": "Boomtrain"
     },
     "boostcommerce.net": {
         "entityName": "Boost Commerce",
@@ -81116,20 +81168,6 @@
             "Department of Jobs and Small Business"
         ],
         "displayName": "Department of Jobs and Small Business"
-    },
-    "ncjrs.gov": {
-        "entityName": "Department of Justice",
-        "aliases": [
-            "Department of Justice"
-        ],
-        "displayName": "Department of Justice"
-    },
-    "ojp.gov": {
-        "entityName": "Department of Justice",
-        "aliases": [
-            "Department of Justice"
-        ],
-        "displayName": "Department of Justice"
     },
     "myflorida.com": {
         "entityName": "Department of Management Services",
@@ -126236,7 +126274,16 @@
     "hh.ru": {
         "entityName": "HeadHunter",
         "aliases": [
-            "HeadHunter"
+            "HeadHunter",
+            "OOO HeadHunter"
+        ],
+        "displayName": "HeadHunter"
+    },
+    "hhcdn.ru": {
+        "entityName": "HeadHunter",
+        "aliases": [
+            "HeadHunter",
+            "OOO HeadHunter"
         ],
         "displayName": "HeadHunter"
     },
@@ -144459,20 +144506,6 @@
         ],
         "displayName": "Intl. Assoc. for Cryptologic Research"
     },
-    "ikonpass.com": {
-        "entityName": "Intrawest",
-        "aliases": [
-            "Intrawest"
-        ],
-        "displayName": "Intrawest"
-    },
-    "winterparkresort.com": {
-        "entityName": "Intrawest US Holdings Inc",
-        "aliases": [
-            "Intrawest US Holdings Inc"
-        ],
-        "displayName": "Intrawest US Holdings"
-    },
     "intrepidtravel.com": {
         "entityName": "Intrepid Group Ltd",
         "aliases": [
@@ -145983,13 +146016,6 @@
             "JETSTAR AIRWAYS PTY LIMITED"
         ],
         "displayName": "JETSTAR AIRWAYS"
-    },
-    "jolstatic.fr": {
-        "entityName": "JEUXONLINE",
-        "aliases": [
-            "JEUXONLINE"
-        ],
-        "displayName": "JEUXONLINE"
     },
     "luckycycle.com": {
         "entityName": "JF Moyersoen",
@@ -207811,13 +207837,6 @@
         ],
         "displayName": "ONEALL"
     },
-    "onemain.co": {
-        "entityName": "ONEMAIN FINANCIAL",
-        "aliases": [
-            "ONEMAIN FINANCIAL"
-        ],
-        "displayName": "ONEMAIN FINANCIAL"
-    },
     "oneworld.com": {
         "entityName": "ONEWORLD MANAGEMENT COMPANY",
         "aliases": [
@@ -207985,13 +208004,6 @@
             "OOO GURU PROJEKTS"
         ],
         "displayName": "GURU PROJEKTS"
-    },
-    "hhcdn.ru": {
-        "entityName": "OOO HeadHunter",
-        "aliases": [
-            "OOO HeadHunter"
-        ],
-        "displayName": "HeadHunter"
     },
     "itsrealgames.com": {
         "entityName": "OOO IT Resheniya",
@@ -209290,13 +209302,6 @@
         ],
         "displayName": "Office of Parliamentary Counsel"
     },
-    "opm.gov": {
-        "entityName": "Office of Personnel Management",
-        "aliases": [
-            "Office of Personnel Management"
-        ],
-        "displayName": "Office of Personnel Management"
-    },
     "legislation.gov.uk": {
         "entityName": "Office of Public Sector Information",
         "aliases": [
@@ -210176,6 +210181,13 @@
             "OneDigitalAd Technologies Pvt. Ltd."
         ],
         "displayName": "OneDigitalAd"
+    },
+    "onemain.co": {
+        "entityName": "OneMain Financial Holdings, LLC",
+        "aliases": [
+            "OneMain Financial Holdings, LLC"
+        ],
+        "displayName": "OneMain Financial Holdings"
     },
     "onemainfinancial.com": {
         "entityName": "OneMain Financial Holdings, LLC",
@@ -226313,11 +226325,11 @@
         "displayName": "PowerReviews"
     },
     "chalkable.com": {
-        "entityName": "PowerSchool",
+        "entityName": "PowerSchool Group LLC",
         "aliases": [
-            "PowerSchool"
+            "PowerSchool Group LLC"
         ],
-        "displayName": "PowerSchool"
+        "displayName": "PowerSchool Group"
     },
     "powerschool.com": {
         "entityName": "PowerSchool Group LLC",
@@ -231032,6 +231044,13 @@
         "displayName": "RACING INTERNET SERVICES"
     },
     "spaceweather.com": {
+        "entityName": "RACKSPACE",
+        "aliases": [
+            "RACKSPACE"
+        ],
+        "displayName": "RACKSPACE"
+    },
+    "spaceweathergallery2.com": {
         "entityName": "RACKSPACE",
         "aliases": [
             "RACKSPACE"
@@ -242570,7 +242589,21 @@
         ],
         "displayName": "Dauran"
     },
+    "jeuxonline.fr": {
+        "entityName": "SARL JeuxOnLine",
+        "aliases": [
+            "SARL JeuxOnLine"
+        ],
+        "displayName": "JeuxOnLine"
+    },
     "jeuxonline.info": {
+        "entityName": "SARL JeuxOnLine",
+        "aliases": [
+            "SARL JeuxOnLine"
+        ],
+        "displayName": "JeuxOnLine"
+    },
+    "jolstatic.fr": {
         "entityName": "SARL JeuxOnLine",
         "aliases": [
             "SARL JeuxOnLine"
@@ -242599,6 +242632,20 @@
         "displayName": "PLAT-NET"
     },
     "dugwood.com": {
+        "entityName": "SARL Yamaboushi",
+        "aliases": [
+            "SARL Yamaboushi"
+        ],
+        "displayName": "Yamaboushi"
+    },
+    "lacoccinelle.net": {
+        "entityName": "SARL Yamaboushi",
+        "aliases": [
+            "SARL Yamaboushi"
+        ],
+        "displayName": "Yamaboushi"
+    },
+    "vachefolle.net": {
         "entityName": "SARL Yamaboushi",
         "aliases": [
             "SARL Yamaboushi"
@@ -249236,7 +249283,24 @@
     "horoscope.fr": {
         "entityName": "Sarl Telemaque",
         "aliases": [
-            "Sarl Telemaque"
+            "Sarl Telemaque",
+            "TELEMAQUE"
+        ],
+        "displayName": "Telemaque"
+    },
+    "telemaque.fr": {
+        "entityName": "Sarl Telemaque",
+        "aliases": [
+            "Sarl Telemaque",
+            "TELEMAQUE"
+        ],
+        "displayName": "Telemaque"
+    },
+    "tlmq.fr": {
+        "entityName": "Sarl Telemaque",
+        "aliases": [
+            "Sarl Telemaque",
+            "TELEMAQUE"
         ],
         "displayName": "Telemaque"
     },
@@ -259948,16 +260012,18 @@
     "smithmicro.com": {
         "entityName": "Smith Micro",
         "aliases": [
-            "Smith Micro"
+            "Smith Micro",
+            "Smith Micro Software, Inc."
         ],
         "displayName": "Smith Micro"
     },
     "smithmicro.io": {
-        "entityName": "Smith Micro Software, Inc.",
+        "entityName": "Smith Micro",
         "aliases": [
+            "Smith Micro",
             "Smith Micro Software, Inc."
         ],
-        "displayName": "Smith Micro Software"
+        "displayName": "Smith Micro"
     },
     "smithoptics.com": {
         "entityName": "Smith Sport Optics, Inc.",
@@ -271570,22 +271636,6 @@
         ],
         "displayName": "String Letter Publishing"
     },
-    "solotouch.com": {
-        "entityName": "Stripe Media Inc.",
-        "aliases": [
-            "Stripe Media Inc.",
-            "Stripe Media, Inc."
-        ],
-        "displayName": "Stripe Media"
-    },
-    "yankscash.com": {
-        "entityName": "Stripe Media Inc.",
-        "aliases": [
-            "Stripe Media Inc.",
-            "Stripe Media, Inc."
-        ],
-        "displayName": "Stripe Media"
-    },
     "stripe.com": {
         "entityName": "Stripe, Inc",
         "aliases": [
@@ -274276,6 +274326,27 @@
         ],
         "displayName": "Swiss International Air Lines"
     },
+    "ricardo.ch": {
+        "entityName": "Swiss Marketplace Group",
+        "aliases": [
+            "Swiss Marketplace Group"
+        ],
+        "displayName": "Swiss Marketplace Group"
+    },
+    "ricardostatic.ch": {
+        "entityName": "Swiss Marketplace Group",
+        "aliases": [
+            "Swiss Marketplace Group"
+        ],
+        "displayName": "Swiss Marketplace Group"
+    },
+    "swissmarketplace.group": {
+        "entityName": "Swiss Marketplace Group",
+        "aliases": [
+            "Swiss Marketplace Group"
+        ],
+        "displayName": "Swiss Marketplace Group"
+    },
     "bern.ch": {
         "entityName": "SwissSign AG",
         "aliases": [
@@ -276083,13 +276154,6 @@
             "TELEGRAM MEDIA GRUPA d.o.o."
         ],
         "displayName": "TELEGRAM MEDIA GRUPA"
-    },
-    "tlmq.fr": {
-        "entityName": "TELEMAQUE",
-        "aliases": [
-            "TELEMAQUE"
-        ],
-        "displayName": "TELEMAQUE"
     },
     "telenor.no": {
         "entityName": "TELENOR ASA",
@@ -287016,6 +287080,15 @@
     "asahi.com": {
         "entityName": "The Asahi Shimbun Company",
         "aliases": [
+            "Asahi Shimbun",
+            "The Asahi Shimbun Company"
+        ],
+        "displayName": "The Asahi Shimbun Company"
+    },
+    "asahicom.jp": {
+        "entityName": "The Asahi Shimbun Company",
+        "aliases": [
+            "Asahi Shimbun",
             "The Asahi Shimbun Company"
         ],
         "displayName": "The Asahi Shimbun Company"
@@ -308041,6 +308114,20 @@
         ],
         "displayName": "U.S. Department of Justice"
     },
+    "ncjrs.gov": {
+        "entityName": "U.S. Department of Justice",
+        "aliases": [
+            "U.S. Department of Justice"
+        ],
+        "displayName": "U.S. Department of Justice"
+    },
+    "ojp.gov": {
+        "entityName": "U.S. Department of Justice",
+        "aliases": [
+            "U.S. Department of Justice"
+        ],
+        "displayName": "U.S. Department of Justice"
+    },
     "usmarshals.gov": {
         "entityName": "U.S. Department of Justice",
         "aliases": [
@@ -308837,6 +308924,13 @@
             "US Military Academy"
         ],
         "displayName": "US Military Academy"
+    },
+    "opm.gov": {
+        "entityName": "US Office of Personnel Management",
+        "aliases": [
+            "US Office of Personnel Management"
+        ],
+        "displayName": "US Office of Personnel Management"
     },
     "usajobs.gov": {
         "entityName": "US Office of Personnel Management",
@@ -338069,13 +338163,6 @@
         ],
         "displayName": "Yalwa"
     },
-    "lacoccinelle.net": {
-        "entityName": "Yamaboushi",
-        "aliases": [
-            "Yamaboushi"
-        ],
-        "displayName": "Yamaboushi"
-    },
     "adust.jp": {
         "entityName": "Yamada Denki CO., LTD.",
         "aliases": [
@@ -338684,6 +338771,41 @@
             "Yankee Publishing Inc."
         ],
         "displayName": "Yankee Publishing"
+    },
+    "clubstroke.net": {
+        "entityName": "YanksCash",
+        "aliases": [
+            "YanksCash"
+        ],
+        "displayName": "YanksCash"
+    },
+    "solotouch.com": {
+        "entityName": "YanksCash",
+        "aliases": [
+            "YanksCash"
+        ],
+        "displayName": "YanksCash"
+    },
+    "yanks.com": {
+        "entityName": "YanksCash",
+        "aliases": [
+            "YanksCash"
+        ],
+        "displayName": "YanksCash"
+    },
+    "yankscash.com": {
+        "entityName": "YanksCash",
+        "aliases": [
+            "YanksCash"
+        ],
+        "displayName": "YanksCash"
+    },
+    "yanksvr.com": {
+        "entityName": "YanksCash",
+        "aliases": [
+            "YanksCash"
+        ],
+        "displayName": "YanksCash"
     },
     "bateaux.com": {
         "entityName": "Yann Venance",
@@ -342940,6 +343062,15 @@
         ],
         "displayName": "Zeta Global"
     },
+    "nudgespot.com": {
+        "entityName": "Zeta Global",
+        "aliases": [
+            "BoomTrain",
+            "Rocket Fuel Inc.",
+            "Zeta Global"
+        ],
+        "displayName": "Zeta Global"
+    },
     "rezync.com": {
         "entityName": "Zeta Global",
         "aliases": [
@@ -345208,13 +345339,6 @@
             "aok contractors"
         ],
         "displayName": "aok contractors"
-    },
-    "thekitchn.com": {
-        "entityName": "apartment therapy",
-        "aliases": [
-            "apartment therapy"
-        ],
-        "displayName": "apartment therapy"
     },
     "apilayer.com": {
         "entityName": "apilayer GmbH",
@@ -352040,20 +352164,6 @@
             "rian ardita"
         ],
         "displayName": "rian ardita"
-    },
-    "ricardo.ch": {
-        "entityName": "ricardo.ch AG",
-        "aliases": [
-            "ricardo.ch AG"
-        ],
-        "displayName": "ricardo.ch"
-    },
-    "ricardostatic.ch": {
-        "entityName": "ricardo.ch AG",
-        "aliases": [
-            "ricardo.ch AG"
-        ],
-        "displayName": "ricardo.ch"
     },
     "rippedclub.net": {
         "entityName": "ripped club",

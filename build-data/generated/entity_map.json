@@ -9755,6 +9755,19 @@
         ],
         "displayName": "Alternet Media"
     },
+    "Alterra Mountain Company": {
+        "aliases": [
+            "Alterra Mountain Company",
+            "Intrawest",
+            "Intrawest US Holdings Inc"
+        ],
+        "properties": [
+            "alterramtn.co",
+            "ikonpass.com",
+            "winterparkresort.com"
+        ],
+        "displayName": "Alterra"
+    },
     "Alterverse": {
         "aliases": [
             "Alterverse"
@@ -12269,10 +12282,16 @@
     },
     "Apartment Therapy Media": {
         "aliases": [
-            "Apartment Therapy Media"
+            "AT Media",
+            "Apartment Therapy Media",
+            "Apartment Therapy, LLC"
         ],
         "properties": [
-            "apartmenttherapy.com"
+            "apartmenttherapy.com",
+            "apartmenttherapymedia.com",
+            "cubbyathome.com",
+            "dormtherapy.com",
+            "thekitchn.com"
         ],
         "displayName": "Apartment Therapy Media"
     },
@@ -13684,15 +13703,6 @@
         ],
         "displayName": "Arzneimittelkommission der deutschen Ärzteschaft (AkdÄ)"
     },
-    "Asahi Shimbun": {
-        "aliases": [
-            "Asahi Shimbun"
-        ],
-        "properties": [
-            "asahicom.jp"
-        ],
-        "displayName": "Asahi Shimbun"
-    },
     "Asap Online Srl": {
         "aliases": [
             "Asap Online Srl"
@@ -13728,7 +13738,8 @@
     },
     "Ascension": {
         "aliases": [
-            "Ascension"
+            "Ascension",
+            "Ascension Health Alliance d/b/a Ascension"
         ],
         "properties": [
             "ascension.org"
@@ -20735,20 +20746,12 @@
         ],
         "displayName": "Beslist.nl"
     },
-    "Best Buy": {
-        "aliases": [
-            "Best Buy"
-        ],
-        "properties": [
-            "bbycastatic.ca"
-        ],
-        "displayName": "Best Buy"
-    },
     "Best Buy Co, Inc.": {
         "aliases": [
             "Best Buy Co, Inc."
         ],
         "properties": [
+            "bbycastatic.ca",
             "bbystatic.com",
             "bestbuy.ca",
             "bestbuy.com",
@@ -23420,15 +23423,6 @@
             "boomkat.com"
         ],
         "displayName": "Boomkat"
-    },
-    "Boomtrain Inc.": {
-        "aliases": [
-            "Boomtrain Inc."
-        ],
-        "properties": [
-            "nudgespot.com"
-        ],
-        "displayName": "Boomtrain"
     },
     "Boost Commerce": {
         "aliases": [
@@ -44181,16 +44175,6 @@
             "training.gov.au"
         ],
         "displayName": "Department of Jobs and Small Business"
-    },
-    "Department of Justice": {
-        "aliases": [
-            "Department of Justice"
-        ],
-        "properties": [
-            "ncjrs.gov",
-            "ojp.gov"
-        ],
-        "displayName": "Department of Justice"
     },
     "Department of Management Services": {
         "aliases": [
@@ -69995,10 +69979,12 @@
     },
     "HeadHunter": {
         "aliases": [
-            "HeadHunter"
+            "HeadHunter",
+            "OOO HeadHunter"
         ],
         "properties": [
-            "hh.ru"
+            "hh.ru",
+            "hhcdn.ru"
         ],
         "displayName": "HeadHunter"
     },
@@ -79265,24 +79251,6 @@
         ],
         "displayName": "Intl. Assoc. for Cryptologic Research"
     },
-    "Intrawest": {
-        "aliases": [
-            "Intrawest"
-        ],
-        "properties": [
-            "ikonpass.com"
-        ],
-        "displayName": "Intrawest"
-    },
-    "Intrawest US Holdings Inc": {
-        "aliases": [
-            "Intrawest US Holdings Inc"
-        ],
-        "properties": [
-            "winterparkresort.com"
-        ],
-        "displayName": "Intrawest US Holdings"
-    },
     "Intrepid Group Ltd": {
         "aliases": [
             "Intrepid Group Ltd"
@@ -80447,15 +80415,6 @@
             "jetstar.com"
         ],
         "displayName": "JETSTAR AIRWAYS"
-    },
-    "JEUXONLINE": {
-        "aliases": [
-            "JEUXONLINE"
-        ],
-        "properties": [
-            "jolstatic.fr"
-        ],
-        "displayName": "JEUXONLINE"
     },
     "JF Moyersoen": {
         "aliases": [
@@ -113505,15 +113464,6 @@
         ],
         "displayName": "ONEALL"
     },
-    "ONEMAIN FINANCIAL": {
-        "aliases": [
-            "ONEMAIN FINANCIAL"
-        ],
-        "properties": [
-            "onemain.co"
-        ],
-        "displayName": "ONEMAIN FINANCIAL"
-    },
     "ONEWORLD MANAGEMENT COMPANY": {
         "aliases": [
             "ONEWORLD MANAGEMENT COMPANY"
@@ -113705,15 +113655,6 @@
             "offguru.ru"
         ],
         "displayName": "GURU PROJEKTS"
-    },
-    "OOO HeadHunter": {
-        "aliases": [
-            "OOO HeadHunter"
-        ],
-        "properties": [
-            "hhcdn.ru"
-        ],
-        "displayName": "HeadHunter"
     },
     "OOO IT Resheniya": {
         "aliases": [
@@ -114854,15 +114795,6 @@
         ],
         "displayName": "Office of Parliamentary Counsel"
     },
-    "Office of Personnel Management": {
-        "aliases": [
-            "Office of Personnel Management"
-        ],
-        "properties": [
-            "opm.gov"
-        ],
-        "displayName": "Office of Personnel Management"
-    },
     "Office of Public Sector Information": {
         "aliases": [
             "Office of Public Sector Information"
@@ -115786,6 +115718,7 @@
             "OneMain Financial Holdings, LLC"
         ],
         "properties": [
+            "onemain.co",
             "onemainfinancial.com"
         ],
         "displayName": "OneMain Financial Holdings"
@@ -124693,20 +124626,12 @@
         ],
         "displayName": "PowerReviews"
     },
-    "PowerSchool": {
-        "aliases": [
-            "PowerSchool"
-        ],
-        "properties": [
-            "chalkable.com"
-        ],
-        "displayName": "PowerSchool"
-    },
     "PowerSchool Group LLC": {
         "aliases": [
             "PowerSchool Group LLC"
         ],
         "properties": [
+            "chalkable.com",
             "powerschool.com"
         ],
         "displayName": "PowerSchool Group"
@@ -128152,7 +128077,8 @@
             "RACKSPACE"
         ],
         "properties": [
-            "spaceweather.com"
+            "spaceweather.com",
+            "spaceweathergallery2.com"
         ],
         "displayName": "RACKSPACE"
     },
@@ -135204,7 +135130,9 @@
             "SARL JeuxOnLine"
         ],
         "properties": [
-            "jeuxonline.info"
+            "jeuxonline.fr",
+            "jeuxonline.info",
+            "jolstatic.fr"
         ],
         "displayName": "JeuxOnLine"
     },
@@ -135240,7 +135168,9 @@
             "SARL Yamaboushi"
         ],
         "properties": [
-            "dugwood.com"
+            "dugwood.com",
+            "lacoccinelle.net",
+            "vachefolle.net"
         ],
         "displayName": "Yamaboushi"
     },
@@ -138996,10 +138926,13 @@
     },
     "Sarl Telemaque": {
         "aliases": [
-            "Sarl Telemaque"
+            "Sarl Telemaque",
+            "TELEMAQUE"
         ],
         "properties": [
-            "horoscope.fr"
+            "horoscope.fr",
+            "telemaque.fr",
+            "tlmq.fr"
         ],
         "displayName": "Telemaque"
     },
@@ -144709,21 +144642,14 @@
     },
     "Smith Micro": {
         "aliases": [
-            "Smith Micro"
-        ],
-        "properties": [
-            "smithmicro.com"
-        ],
-        "displayName": "Smith Micro"
-    },
-    "Smith Micro Software, Inc.": {
-        "aliases": [
+            "Smith Micro",
             "Smith Micro Software, Inc."
         ],
         "properties": [
+            "smithmicro.com",
             "smithmicro.io"
         ],
-        "displayName": "Smith Micro Software"
+        "displayName": "Smith Micro"
     },
     "Smith Sport Optics, Inc.": {
         "aliases": [
@@ -152080,17 +152006,6 @@
         ],
         "displayName": "String Letter Publishing"
     },
-    "Stripe Media Inc.": {
-        "aliases": [
-            "Stripe Media Inc.",
-            "Stripe Media, Inc."
-        ],
-        "properties": [
-            "solotouch.com",
-            "yankscash.com"
-        ],
-        "displayName": "Stripe Media"
-    },
     "Stripe, Inc": {
         "aliases": [
             "Stripe",
@@ -153744,6 +153659,17 @@
         ],
         "displayName": "Swiss International Air Lines"
     },
+    "Swiss Marketplace Group": {
+        "aliases": [
+            "Swiss Marketplace Group"
+        ],
+        "properties": [
+            "ricardo.ch",
+            "ricardostatic.ch",
+            "swissmarketplace.group"
+        ],
+        "displayName": "Swiss Marketplace Group"
+    },
     "SwissSign AG": {
         "aliases": [
             "SwissSign AG"
@@ -154854,15 +154780,6 @@
             "net.hr"
         ],
         "displayName": "TELEGRAM MEDIA GRUPA"
-    },
-    "TELEMAQUE": {
-        "aliases": [
-            "TELEMAQUE"
-        ],
-        "properties": [
-            "tlmq.fr"
-        ],
-        "displayName": "TELEMAQUE"
     },
     "TELENOR ASA": {
         "aliases": [
@@ -159273,10 +159190,12 @@
     },
     "The Asahi Shimbun Company": {
         "aliases": [
+            "Asahi Shimbun",
             "The Asahi Shimbun Company"
         ],
         "properties": [
-            "asahi.com"
+            "asahi.com",
+            "asahicom.jp"
         ],
         "displayName": "The Asahi Shimbun Company"
     },
@@ -168595,6 +168514,8 @@
         "properties": [
             "ada.gov",
             "justice.gov",
+            "ncjrs.gov",
+            "ojp.gov",
             "usmarshals.gov"
         ],
         "displayName": "U.S. Department of Justice"
@@ -169362,6 +169283,7 @@
             "US Office of Personnel Management"
         ],
         "properties": [
+            "opm.gov",
             "usajobs.gov"
         ],
         "displayName": "US Office of Personnel Management"
@@ -184398,15 +184320,6 @@
         ],
         "displayName": "Yalwa"
     },
-    "Yamaboushi": {
-        "aliases": [
-            "Yamaboushi"
-        ],
-        "properties": [
-            "lacoccinelle.net"
-        ],
-        "displayName": "Yamaboushi"
-    },
     "Yamada Denki CO., LTD.": {
         "aliases": [
             "YAMADA DENKI CO., LTD."
@@ -184532,6 +184445,19 @@
             "newengland.com"
         ],
         "displayName": "Yankee Publishing"
+    },
+    "YanksCash": {
+        "aliases": [
+            "YanksCash"
+        ],
+        "properties": [
+            "clubstroke.net",
+            "solotouch.com",
+            "yanks.com",
+            "yankscash.com",
+            "yanksvr.com"
+        ],
+        "displayName": "YanksCash"
     },
     "Yann Venance": {
         "aliases": [
@@ -186193,6 +186119,7 @@
         ],
         "properties": [
             "boomtrain.com",
+            "nudgespot.com",
             "rezync.com",
             "rfihub.com",
             "rfihub.net",
@@ -187355,15 +187282,6 @@
             "mrdouble.bz"
         ],
         "displayName": "aok contractors"
-    },
-    "apartment therapy": {
-        "aliases": [
-            "apartment therapy"
-        ],
-        "properties": [
-            "thekitchn.com"
-        ],
-        "displayName": "apartment therapy"
     },
     "apilayer GmbH": {
         "aliases": [
@@ -193186,16 +193104,6 @@
             "eyangbatara.com"
         ],
         "displayName": "rian ardita"
-    },
-    "ricardo.ch AG": {
-        "aliases": [
-            "ricardo.ch AG"
-        ],
-        "properties": [
-            "ricardo.ch",
-            "ricardostatic.ch"
-        ],
-        "displayName": "ricardo.ch"
     },
     "ripped club": {
         "aliases": [
